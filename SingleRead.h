@@ -51,7 +51,7 @@ bool SingleRead::read(int argc, std::istream* argv[], int flags) {
 
 void SingleRead::write(int argc, std::ostream* argv[]) {
 	assert(argc == 1);
-	(*argv[0])<<">"<<name<<std::endl<<readseq<<std::endl;
+	(*argv[0])<<">"<<name<<"\n"<<readseq<<"\n";
 }
 
 //calculate if this read is low quality
