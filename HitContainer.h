@@ -86,7 +86,7 @@ void HitContainer<HitType>::write(std::ostream& out) {
 		for (HIT_INT_TYPE j = s[i]; j < s[i + 1]; j++) {
 			hits[j].write(out);
 		}
-		out<<std::endl;
+		out<<"\n";
 	}
 }
 
